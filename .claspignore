@@ -1,0 +1,4 @@
+# Исключаем все файлы кроме bundle.js
+*
+!bundle.js
+!appsscript.json
